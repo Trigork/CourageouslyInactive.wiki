@@ -3,6 +3,6 @@ This project is a tribute to the Bravely Saga, we're doing this because we love 
 Courageously Inactive aims to tell a short but complete story that pays homage mostly to Bravely Default, with a new combat system and a redefined Class scheme.
 
 ## The Team
-Rodrigo "Trigork" Martin - Artist / Project Manager / Developer
-DosZak - Gameplay Designer / Developer
-Akia - Story Writer
+* Rodrigo "Trigork" Martin - Artist / Project Manager / Developer
+* DosZak - Gameplay Designer / Developer
+* Akia - Story Writer
